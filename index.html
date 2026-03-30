@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Jasil | Data Scientist & Python Developer</title>
+  <meta name="description" content="Portfolio of Jasil – Data Analyst, Data Scientist, and Python Fullstack Developer." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- Animated Background -->
+  <div class="bg-animation">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Particle Canvas -->
+  <canvas id="particles"></canvas>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="logo">JASIL</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" class="mob-link">About</a>
+    <a href="#skills" class="mob-link">Skills</a>
+    <a href="#projects" class="mob-link">Projects</a>
+    <a href="#contact" class="mob-link">Contact</a>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section id="hero">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="dot"></span> Available for opportunities
+      </div>
+      <h1 class="hero-title">
+        Hi, I'm <span class="gradient-text">Jasil</span>
+      </h1>
+      <div class="typewriter-wrap">
+        <span class="typewriter" id="typewriter"></span><span class="cursor">|</span>
+      </div>
+      <p class="hero-desc">
+        Turning raw data into powerful insights — and ideas into scalable web applications.
+        I blend analytical thinking with engineering precision to build things that matter.
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-outline">Get In Touch</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">3+</span><span class="stat-label">Years Experience</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">20+</span><span class="stat-label">Projects Built</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">10+</span><span class="stat-label">Technologies</span></div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about">
+    <div class="container">
+      <div class="section-label">About Me</div>
+      <h2 class="section-title">Passionate about <span class="gradient-text">Data & Code</span></h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I'm <strong>Jasil</strong>, a multi-disciplined technologist with a deep passion for
+            <strong>Data Analysis</strong>, <strong>Data Science</strong>, and <strong>Python Fullstack Development</strong>.
+            I bring together the worlds of data and software, building end-to-end solutions — from
+            crunching complex datasets to deploying production-ready web applications.
+          </p>
+          <p>
+            My approach is rooted in clarity: clean code, clear insights. Whether it's designing
+            machine learning pipelines, crafting interactive dashboards, or engineering scalable
+            backend systems, I focus on delivering real, measurable value.
+          </p>
+          <div class="about-tags">
+            <span class="tag">Problem Solver</span>
+            <span class="tag">Data-Driven</span>
+            <span class="tag">Full-Stack Thinker</span>
+            <span class="tag">ML Enthusiast</span>
+            <span class="tag">Python Lover</span>
+          </div>
+        </div>
+        <div class="about-cards">
+          <div class="info-card glass">
+            <div class="info-icon">📊</div>
+            <div>
+              <h4>Data Analysis</h4>
+              <p>Transforming messy data into meaningful stories using statistical methods and visualizations.</p>
+            </div>
+          </div>
+          <div class="info-card glass">
+            <div class="info-icon">🤖</div>
+            <div>
+              <h4>Data Science</h4>
+              <p>Building predictive models and ML pipelines that drive smarter decisions.</p>
+            </div>
+          </div>
+          <div class="info-card glass">
+            <div class="info-icon">🐍</div>
+            <div>
+              <h4>Python Fullstack</h4>
+              <p>Engineering robust web applications from backend APIs to polished frontends.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-label">My Toolkit</div>
+      <h2 class="section-title">Skills & <span class="gradient-text">Technologies</span></h2>
+
+      <div class="skills-grid">
+
+        <div class="skill-category glass">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">📊</span>
+            <h3>Data Analysis</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info"><span>Python (Pandas, NumPy)</span><span>95%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-w="95"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>SQL & PostgreSQL</span><span>88%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-w="88"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Excel & Power BI</span><span>82%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-w="82"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Matplotlib & Seaborn</span><span>90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-w="90"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category glass">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🤖</span>
+            <h3>Data Science & ML</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info"><span>Scikit-learn</span><span>88%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-w="88"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>TensorFlow / Keras</span><span>75%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-w="75"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Feature Engineering</span><span>85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-w="85"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Jupyter Notebooks</span><span>92%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-w="92"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category glass">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🐍</span>
+            <h3>Python Fullstack</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info"><span>Django & DRF</span><span>90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-w="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>FastAPI / Flask</span><span>83%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-w="83"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>HTML / CSS / JS</span><span>87%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-w="87"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>REST APIs & PostgreSQL</span><span>88%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-w="88"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category glass">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">⚙️</span>
+            <h3>Tools & DevOps</h3>
+          </div>
+          <div class="skill-items">
+            <div class="skill-item">
+              <div class="skill-info"><span>Git & GitHub</span><span>90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-w="90"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Docker</span><span>70%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-w="70"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Render / Railway</span><span>78%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-w="78"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info"><span>Google Sheets API</span><span>85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-w="85"></div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-label">My Work</div>
+      <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+      <div class="projects-grid">
+
+        <div class="project-card glass">
+          <div class="project-top">
+            <div class="project-icon">📈</div>
+            <div class="project-tags">
+              <span class="ptag">Django</span>
+              <span class="ptag">Python</span>
+              <span class="ptag">PostgreSQL</span>
+            </div>
+          </div>
+          <h3>Retail Loyalty Analytics Dashboard</h3>
+          <p>A full-featured analytics platform for retail loyalty programs. Includes customer segmentation, LTV analysis, gap analysis, RFM scoring, and interactive reporting built on Django with real-time data from Google Sheets.</p>
+          <div class="project-footer">
+            <span class="pstatus active">Live Project</span>
+          </div>
+        </div>
+
+        <div class="project-card glass">
+          <div class="project-top">
+            <div class="project-icon">🤖</div>
+            <div class="project-tags">
+              <span class="ptag">Scikit-learn</span>
+              <span class="ptag">Pandas</span>
+              <span class="ptag">Flask</span>
+            </div>
+          </div>
+          <h3>Customer Churn Prediction Model</h3>
+          <p>Machine learning pipeline that predicts customer churn with high accuracy using feature engineering, ensemble methods, and SHAP explainability. Deployed as a REST API with a Flask interface.</p>
+          <div class="project-footer">
+            <span class="pstatus">ML / AI</span>
+          </div>
+        </div>
+
+        <div class="project-card glass">
+          <div class="project-top">
+            <div class="project-icon">📊</div>
+            <div class="project-tags">
+              <span class="ptag">Power BI</span>
+              <span class="ptag">SQL</span>
+              <span class="ptag">Python</span>
+            </div>
+          </div>
+          <h3>Sales Intelligence Report</h3>
+          <p>End-to-end BI solution: automated ETL pipelines that pull sales data, clean and transform it with Python, then serve interactive Power BI dashboards for executive decision-making.</p>
+          <div class="project-footer">
+            <span class="pstatus">Analytics</span>
+          </div>
+        </div>
+
+        <div class="project-card glass">
+          <div class="project-top">
+            <div class="project-icon">🌐</div>
+            <div class="project-tags">
+              <span class="ptag">Django REST</span>
+              <span class="ptag">JWT</span>
+              <span class="ptag">React</span>
+            </div>
+          </div>
+          <h3>Fullstack Claim Management System</h3>
+          <p>A complete claim processing web app with multi-role authentication, real-time status tracking, 5-star feedback ratings, and data persistence via Google Sheets API integration.</p>
+          <div class="project-footer">
+            <span class="pstatus active">Live Project</span>
+          </div>
+        </div>
+
+        <div class="project-card glass">
+          <div class="project-top">
+            <div class="project-icon">🧠</div>
+            <div class="project-tags">
+              <span class="ptag">NLP</span>
+              <span class="ptag">Python</span>
+              <span class="ptag">FastAPI</span>
+            </div>
+          </div>
+          <h3>Sentiment Analysis API</h3>
+          <p>NLP-powered sentiment analysis service that processes customer reviews and feedback. Uses transformer models for accuracy, wrapped in a high-performance FastAPI backend with caching.</p>
+          <div class="project-footer">
+            <span class="pstatus">NLP / AI</span>
+          </div>
+        </div>
+
+        <div class="project-card glass">
+          <div class="project-top">
+            <div class="project-icon">🔍</div>
+            <div class="project-tags">
+              <span class="ptag">Python</span>
+              <span class="ptag">Plotly</span>
+              <span class="ptag">Streamlit</span>
+            </div>
+          </div>
+          <h3>EDA Automation Tool</h3>
+          <p>An automated exploratory data analysis platform built with Streamlit. Upload any dataset and instantly generate statistical summaries, distribution plots, correlation heatmaps, and outlier detection reports.</p>
+          <div class="project-footer">
+            <span class="pstatus">Data Science</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-label">Let's Connect</div>
+      <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+      <p class="contact-sub">Have a project in mind or want to collaborate? I'd love to hear from you.</p>
+
+      <div class="contact-layout">
+        <div class="contact-info">
+          <div class="contact-card glass">
+            <div class="c-icon">📧</div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:jasil@email.com">jasil@email.com</a>
+            </div>
+          </div>
+          <div class="contact-card glass">
+            <div class="c-icon">💼</div>
+            <div>
+              <h4>LinkedIn</h4>
+              <a href="https://linkedin.com/in/jasil" target="_blank">linkedin.com/in/jasil</a>
+            </div>
+          </div>
+          <div class="contact-card glass">
+            <div class="c-icon">🐙</div>
+            <div>
+              <h4>GitHub</h4>
+              <a href="https://github.com/jasil" target="_blank">github.com/jasil</a>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form glass" id="contactForm">
+          <div class="form-group">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="John Doe" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="john@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" placeholder="Project Collaboration" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-w" id="submitBtn">
+            <span>Send Message</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+          <div class="form-success" id="formSuccess">✅ Message sent! I'll get back to you soon.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-logo">JASIL</span>
+      <p>© 2026 Jasil. Built with passion & Python.</p>
+      <div class="footer-links">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
